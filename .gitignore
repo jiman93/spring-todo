@@ -1,0 +1,32 @@
+# Maven
+/target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Logs
+logs/
+*.log
+
+# Env
+.env
+
+# OS Files
+Thumbs.db
+
+# Compiled classes
+*.class
+
+# H2 database files (if file-based)
+*.mv.db
+*.h2.db
